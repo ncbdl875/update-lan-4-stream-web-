@@ -1962,13 +1962,15 @@ async function saveUserDataToFirebase(addedAccs) {
     console.error("Lỗi lưu dữ liệu cá nhân lên Firebase:", e);
   }
 }
+
 // Chạy tự động khi tải xong trang web
 document.addEventListener('DOMContentLoaded', () => {
   updateUIUserInfo();
-  updateVisitorCount();       // 👈 Thêm dòng này để chạy bộ đếm
-  listenToTodayCheerTotal();  // 👈 Thêm dòng này để đồng bộ Cheer Bomb toàn web
-window.updateUIUserInfo = updateUIUserInfo;
-window.saveUserDataToFirebase = saveUserDataToFirebase;
+  updateVisitorCount();
+  listenToTodayCheerTotal();
+  createJinFallingEffect();
+  window.updateUIUserInfo = updateUIUserInfo;
+  window.saveUserDataToFirebase = saveUserDataToFirebase;
 });
 
 // Hàm đếm lượt truy cập CHUẨN REALTIME
@@ -1997,6 +1999,7 @@ async function updateVisitorCount() {
     console.error("Lỗi đếm lượt truy cập:", err);
   }
 }
+
 // Hàm hiển thị popup, giữ nguyên giao diện xác minh mỗi lần mở.
 window.openMixtape = function() {
   document.getElementById('mixtapeModal').style.display = 'flex';
@@ -2018,43 +2021,41 @@ window.verifyMixtapeAnswer = function(event) {
   frame.style.display = 'block';
   if (!frame.src) frame.src = frame.dataset.src;
   return false;
-  };
+};
+
 function closeJinPopup() {
-    const overlay = document.getElementById('jinPopupOverlay');
-    if (overlay) {
-      overlay.style.opacity = '0';
-      setTimeout(() => {
-        overlay.style.display = 'none';
-      }, 300);
-    }
+  const overlay = document.getElementById('jinPopupOverlay');
+  if (overlay) {
+    overlay.style.opacity = '0';
+    setTimeout(() => {
+      overlay.style.display = 'none';
+    }, 300);
   }
+}
 
-  function createJinFallingEffect() {
-    const symbols = ['🐹', '💖', '💜', '🎂', '✨'];
+function createJinFallingEffect() {
+  const symbols = ['🐹', '💖', '💜', '🎂', '✨'];
 
-    setInterval(() => {
-      const flake = document.createElement('div');
-      flake.className = 'jin-flake';
-      flake.innerText = symbols[Math.floor(Math.random() * symbols.length)];
+  setInterval(() => {
+    const flake = document.createElement('div');
+    flake.className = 'jin-flake';
+    flake.innerText = symbols[Math.floor(Math.random() * symbols.length)];
 
-      flake.style.left = Math.random() * 100 + 'vw';
-      flake.style.fontSize = (Math.random() * 14 + 14) + 'px';
+    flake.style.left = Math.random() * 100 + 'vw';
+    flake.style.fontSize = (Math.random() * 14 + 14) + 'px';
 
-      const duration = Math.random() * 3 + 4;
-      flake.style.animationDuration = duration + 's';
+    const duration = Math.random() * 3 + 4;
+    flake.style.animationDuration = duration + 's';
 
-      document.body.appendChild(flake);
+    document.body.appendChild(flake);
 
-      setTimeout(() => {
-        flake.remove();
-      }, duration * 1000);
-    }, 350);
-  }
-  window.closeJinPopup = closeJinPopup;
+    setTimeout(() => {
+      flake.remove();
+    }, duration * 1000);
+  }, 350);
+}
 
-  document.addEventListener('DOMContentLoaded', () => {
-    createJinFallingEffect();
-  });
+window.closeJinPopup = closeJinPopup;
 </script>
 </body>
 </html>
