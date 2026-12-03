@@ -2018,6 +2018,7 @@ window.verifyMixtapeAnswer = function(event) {
   frame.style.display = 'block';
   if (!frame.src) frame.src = frame.dataset.src;
   return false;
+  };
 function closeJinPopup() {
     const overlay = document.getElementById('jinPopupOverlay');
     if (overlay) {
@@ -2049,7 +2050,6 @@ function closeJinPopup() {
       }, duration * 1000);
     }, 350);
   }
-
   window.closeJinPopup = closeJinPopup;
 
   document.addEventListener('DOMContentLoaded', () => {
