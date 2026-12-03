@@ -12,8 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ncbotdl875.stream/">
   <meta property="og:title" content="NHỮNG CON BOT ĐAU LƯNG • SUPPORT ONLY BTS">
-  <meta property="og:descr
-  iption" content="Trang web cập nhật và hỗ trợ stream nhạc số cho BTS đa nền tảng, do NCBDL team host.">
+  <meta property="og:description" content="Trang web cập nhật và hỗ trợ stream nhạc số cho BTS đa nền tảng, do NCBDL team host.">
   <meta property="og:image" content="https://ncbotdl875.stream/logo.png">
 
   <!-- ============================================================ -->
@@ -198,46 +197,46 @@
     }
 
     /* 💣 NÚT BẮN CHEER BOMB NỔI CỐ ĐỊNH (HOÀN THIỆN ICON TRÀN VIỀN 3D) */
-.floating-cheer-btn {
-  position: fixed;
-  bottom: 22px;
-  right: 20px;
-  z-index: 999;
-  background: rgba(255, 255, 255, 0.9);
-  border: 2px solid #7000f9;
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-radius: 50px;
-  padding: 6px 18px 6px 8px; /* Tối ưu khoảng cách trong khung */
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  box-shadow: 0 8px 25px rgba(112, 0, 249, 0.35);
-  cursor: pointer;
-  transition: transform 0.2s, background 0.2s;
-  animation: floatBounce 3s infinite ease-in-out;
-  overflow: visible; /* Cho phép icon tràn viền ra ngoài khung */
-}
+    .floating-cheer-btn {
+      position: fixed;
+      bottom: 22px;
+      right: 20px;
+      z-index: 999;
+      background: rgba(255, 255, 255, 0.9);
+      border: 2px solid #7000f9;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-radius: 50px;
+      padding: 6px 18px 6px 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 8px 25px rgba(112, 0, 249, 0.35);
+      cursor: pointer;
+      transition: transform 0.2s, background 0.2s;
+      animation: floatBounce 3s infinite ease-in-out;
+      overflow: visible;
+    }
 
-/* Cấu hình Icon Bomb TO và TRỒI RA NGOÀI KHUNG */
-.floating-cheer-btn img {
-  width: 100px !important;  /* Tăng kích thước icon to gấp đôi */
-  height: 100px !important;
-  margin-top: -25px;       /* Đẩy trồi tràn lên phía trên viền */
-  margin-bottom: -25px;    /* Đẩy trồi tràn xuống phía dưới viền */
-  margin-left: -15px;      /* Đẩy trồi tràn sang bên trái */
-  filter: drop-shadow(0 4px 10px rgba(112, 0, 249, 0.5));
-  transition: transform 0.25s ease;
-}
+    .floating-cheer-btn img {
+      width: 100px !important;
+      height: 100px !important;
+      margin-top: -25px;
+      margin-bottom: -25px;
+      margin-left: -15px;
+      filter: drop-shadow(0 4px 10px rgba(112, 0, 249, 0.5));
+      transition: transform 0.25s ease;
+    }
 
-.floating-cheer-btn:hover {
-  transform: scale(1.06);
-  background: #ffffff;
-}
+    .floating-cheer-btn:hover {
+      transform: scale(1.06);
+      background: #ffffff;
+    }
 
-.floating-cheer-btn:hover img {
-  transform: scale(1.15) rotate(12deg); /* Lắc nhẹ icon khi di chuột vào */
-}
+    .floating-cheer-btn:hover img {
+      transform: scale(1.15) rotate(12deg);
+    }
+
     /* HIỆU ỨNG BOMB BAY LÊN KHI BẤM TAY */
     .flying-bomb-particle {
       position: fixed;
@@ -262,123 +261,118 @@
         transform: translateY(-130px) scale(1.6) rotate(20deg);
       }
     }
-/* Thẻ đếm số người ghé thăm ở GÓC DƯỚI BÊN TRÁI (Đối diện Cheer Bomb) */
-.visitor-badge {
-  position: fixed;
-  bottom: 22px;  /* Đặt xuống đáy màn hình (ngang hàng với Cheer Bomb) */
-  left: 20px;    /* Căn sát lề trái */
-  z-index: 999;
-  background: rgba(255, 255, 255, 0.9);
-  border: 1.5px solid #7000f9;
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-radius: 50px;
-  padding: 8px 16px;
-  font-size: 12px;
-  font-weight: 800;
-  color: #3b0764;
-  box-shadow: 0 8px 25px rgba(112, 0, 249, 0.25);
-}
 
-/* Căn chỉnh lại trên màn hình điện thoại nhỏ */
-@media (max-width: 480px) {
-  .visitor-badge {
-    bottom: 15px;
-    left: 10px;
-    font-size: 10.5px;
-    padding: 6px 12px;
-  }
-}
+    /* Thẻ đếm số người ghé thăm ở GÓC DƯỚI BÊN TRÁI */
+    .visitor-badge {
+      position: fixed;
+      bottom: 22px;
+      left: 20px;
+      z-index: 999;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1.5px solid #7000f9;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-radius: 50px;
+      padding: 8px 16px;
+      font-size: 12px;
+      font-weight: 800;
+      color: #3b0764;
+      box-shadow: 0 8px 25px rgba(112, 0, 249, 0.25);
+    }
 
-/* ============================================================ */
-/* 🌟 BANNER DÒNG TIN CHẠY CHỮ NỐI ĐUÔI KHÔNG BỊ GIẬT/MẤT TIN */
-/* ============================================================ */
-.ticker-wrap {
-  width: 100%;
-  overflow: hidden;
-  background: linear-gradient(90deg, #3a0e68, #7000f9, #3a0e68);
-  border: 1.5px solid #ffd700;
-  box-shadow: 0 0 12px rgba(255, 215, 0, 0.4);
-  border-radius: 25px;
-  padding: 8px 0;
-  margin: 10px 0 16px 0;
-  color: #ffffff;
-  font-size: 12.5px;
-  font-weight: 700;
-  box-sizing: border-box;
-  white-space: nowrap;
-}
+    @media (max-width: 480px) {
+      .visitor-badge {
+        bottom: 15px;
+        left: 10px;
+        font-size: 10.5px;
+        padding: 6px 12px;
+      }
+    }
 
-.ticker {
-  display: inline-block;
-  white-space: nowrap;
-  animation: ticker-seamless 25s linear infinite;
-}
+    /* ============================================================ */
+    /* 🌟 BANNER DÒNG TIN CHẠY CHỮ NỐI ĐUÔI KHÔNG BỊ GIẬT/MẤT TIN */
+    /* ============================================================ */
+    .ticker-wrap {
+      width: 100%;
+      overflow: hidden;
+      background: linear-gradient(90deg, #3a0e68, #7000f9, #3a0e68);
+      border: 1.5px solid #ffd700;
+      box-shadow: 0 0 12px rgba(255, 215, 0, 0.4);
+      border-radius: 25px;
+      padding: 8px 0;
+      margin: 10px 0 16px 0;
+      color: #ffffff;
+      font-size: 12.5px;
+      font-weight: 700;
+      box-sizing: border-box;
+      white-space: nowrap;
+    }
 
-/* Di chuột / Động tay vào thì tạm dừng để dễ đọc */
-.ticker-wrap:hover .ticker {
-  animation-play-state: paused;
-}
+    .ticker {
+      display: inline-block;
+      white-space: nowrap;
+      animation: ticker-seamless 25s linear infinite;
+    }
 
-@keyframes ticker-seamless {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-50%); /* Trượt đúng -50% để chữ gối đầu nối đuôi vô tận */
-  }
-}
+    .ticker-wrap:hover .ticker {
+      animation-play-state: paused;
+    }
 
-.ticker-highlight {
-  color: #ffd700;
-  font-weight: 800;
-}
-/* ============================================================ */
-/* 🔑 3. KHUNG MÃ KHÔI PHỤC & NICKNAME TRONG POP-UP (ĐÃ TỐI ƯU DỄ ĐỌC) */
-/* ============================================================ */
-.user-sync-card {
-  background: rgba(112, 0, 249, 0.08); /* Nền tím nhạt đồng bộ với khung Pop-up */
-  border: 1.5px dashed #7000f9;          /* Viền nét đứt màu tím đậm nổi bật */
-  border-radius: 14px;
-  padding: 12px 14px;
-  margin-top: 16px;
-  text-align: left;
-  font-size: 13.5px;                    /* Tăng kích thước chữ to rõ hơn */
-  font-weight: 700;                     /* In đậm nét chữ */
-  color: #3b0764 !important;            /* Màu tím sẫm cực nét trên nền sáng */
-}
+    @keyframes ticker-seamless {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
 
-/* Mã Code màu tím nổi bật */
-.sync-code-badge {
-  background: #7000f9;
-  color: #ffffff !important;
-  padding: 4px 9px;
-  border-radius: 6px;
-  font-family: monospace;
-  font-weight: 800;
-  letter-spacing: 1px;
-  font-size: 13px;
-}
+    .ticker-highlight {
+      color: #ffd700;
+      font-weight: 800;
+    }
 
-/* Các Nút bấm Nổi bật */
-.btn-sync-action {
-  background: #7000f9;                  /* Nút nền tím rõ ràng */
-  border: none;
-  color: #ffffff !important;
-  border-radius: 8px;
-  padding: 5px 11px;
-  font-size: 12px;
-  font-weight: 800;
-  cursor: pointer;
-  transition: all 0.2s ease;
-  box-shadow: 0 2px 6px rgba(112, 0, 249, 0.2);
-}
+    /* ============================================================ */
+    /* 🔑 3. KHUNG MÃ KHÔI PHỤC & NICKNAME TRONG POP-UP */
+    /* ============================================================ */
+    .user-sync-card {
+      background: rgba(112, 0, 249, 0.08);
+      border: 1.5px dashed #7000f9;
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin-top: 16px;
+      text-align: left;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #3b0764 !important;
+    }
 
-.btn-sync-action:hover {
-  background: #4a0e68;
-  transform: translateY(-1px);
-}
-    /* 🎟️ KHUNG DOANH THU TOUR (2 TIER ACCORDION - THU GỌN VÀ MỞ KHI BẤM XEM) */
+    .sync-code-badge {
+      background: #7000f9;
+      color: #ffffff !important;
+      padding: 4px 9px;
+      border-radius: 6px;
+      font-family: monospace;
+      font-weight: 800;
+      letter-spacing: 1px;
+      font-size: 13px;
+    }
+
+    .btn-sync-action {
+      background: #7000f9;
+      border: none;
+      color: #ffffff !important;
+      border-radius: 8px;
+      padding: 5px 11px;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 2px 6px rgba(112, 0, 249, 0.2);
+    }
+
+    .btn-sync-action:hover {
+      background: #4a0e68;
+      transform: translateY(-1px);
+    }
+
+    /* 🎟️ KHUNG DOANH THU TOUR */
     .tour-main-card {
       background: rgba(255, 255, 255, 0.35);
       border: 1px solid rgba(255, 255, 255, 0.6);
@@ -413,7 +407,6 @@
       border-top: 1px dashed rgba(85, 12, 92, 0.2);
     }
 
-    /* Sub-box cho từng vị trí show */
     .tour-location-card {
       background: rgba(255, 255, 255, 0.5);
       border: 1px solid rgba(255, 255, 255, 0.8);
@@ -645,95 +638,86 @@
     }
 
     #loading { color: #550c5c; font-weight: 600; font-size: 14px; margin-top: 30px; }
-    /* Nút nổi Gửi Lời Nhắn (Xếp ngay trên nút Cheer Bomb) */
-.floating-msg-btn {
-  position: fixed;
-  bottom: 85px;
-  right: 20px;
-  z-index: 999;
-  background: rgba(255, 255, 255, 0.9);
-  border: 1.5px solid #7000f9;
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-radius: 50px;
-  padding: 7px 15px;
-  font-size: 12.5px;
-  font-weight: 800;
-  color: #3b0764;
-  box-shadow: 0 6px 20px rgba(112, 0, 249, 0.25);
-  cursor: pointer;
-  transition: transform 0.2s, background 0.2s;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
 
-.floating-msg-btn:hover {
-  transform: scale(1.06);
-  background: #ffffff;
-}
+    /* Nút nổi Gửi Lời Nhắn */
+    .floating-msg-btn {
+      position: fixed;
+      bottom: 85px;
+      right: 20px;
+      z-index: 999;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1.5px solid #7000f9;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-radius: 50px;
+      padding: 7px 15px;
+      font-size: 12.5px;
+      font-weight: 800;
+      color: #3b0764;
+      box-shadow: 0 6px 20px rgba(112, 0, 249, 0.25);
+      cursor: pointer;
+      transition: transform 0.2s, background 0.2s;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
 
-/* Căn chỉnh trên màn hình điện thoại */
-@media (max-width: 480px) {
-  .floating-msg-btn {
-    bottom: 75px;
-    right: 10px;
-    font-size: 11px;
-    padding: 6px 12px;
-  }
-}
+    .floating-msg-btn:hover {
+      transform: scale(1.06);
+      background: #ffffff;
+    }
 
-/* ============================================================ */
-/* 📱 TÙY CHỈNH GIAO DIỆN RIÊNG CHO ĐIỆN THOẠI */
-/* ============================================================ */
-@media (max-width: 480px) {
-  /* Chỉnh lề trên/dưới của toàn bộ trang */
-  body {
-    padding: 15px 10px 90px 10px;
-  }
+    @media (max-width: 480px) {
+      .floating-msg-btn {
+        bottom: 75px;
+        right: 10px;
+        font-size: 11px;
+        padding: 6px 12px;
+      }
+    }
 
-  /* Chỉnh kích thước Logo trên điện thoại */
-  .profile-img {
-    width: 95px;
-    height: 95px;
-  }
+    /* ============================================================ */
+    /* 📱 TÙY CHỈNH GIAO DIỆN RIÊNG CHO ĐIỆN THOẠI */
+    /* ============================================================ */
+    @media (max-width: 480px) {
+      body {
+        padding: 15px 10px 90px 10px;
+      }
+      .profile-img {
+        width: 95px;
+        height: 95px;
+      }
+      .top-title {
+        font-size: 20px;
+      }
+      h1 {
+        font-size: 20px;
+      }
+      .link-box {
+        padding: 12px 14px;
+        font-size: 13.5px;
+      }
+      .floating-cheer-btn {
+        bottom: 10px;
+        right: 9px;
+      }
+    }
 
-  /* Chỉnh cỡ chữ tiêu đề */
-  .top-title {
-    font-size: 20px;
-  }
-  h1 {
-    font-size: 20px;
-  }
-
-  /* Chỉnh khoảng cách ô Link Box */
-  .link-box {
-    padding: 12px 14px;
-    font-size: 13.5px;
-  }
-
-  /* Chỉnh nút nổi Cheer Bomb */
-  .floating-cheer-btn {
-    bottom: 10px;
-    right: 9px;
-  }
-}
-/* K. BẢNG POP-UP APP TẠO MIXTAPE */
+    /* K. BẢNG POP-UP APP TẠO MIXTAPE */
     .mixtape-modal-content {
-      background: #f09eff72; /* Tông màu tối để đồng bộ với dark mode của web Mixtape */
+      background: #f09eff72;
       border: 1.5px solid rgba(112, 0, 249, 0.6);
-      padding: 40px 10px 10px 10px; /* Chừa khoảng trống phía trên cho nút Tắt */
+      padding: 40px 10px 10px 10px;
       border-radius: 24px;
       max-width: 800px;
       width: 95%;
-      height: 85vh; /* Chiều cao chiếm 85% màn hình */
+      height: 85vh;
       position: relative;
       box-shadow: 0 15px 50px rgba(0, 0, 0, 0.8);
       animation: popUpAnim 0.25s ease-out;
       display: flex;
       flex-direction: column;
     }
-    /* ARMY gate: chỉ hiển thị trước khi tải iframe playlist */
     .mixtape-gate {
       flex: 1;
       min-height: 0;
@@ -795,9 +779,163 @@
       transform: scale(1.15); 
       color: #ffffff; 
     }
+
+    /* ==========================================
+       🐹 BỘ GIAO DIỆN MỪNG SINH NHẬT JIN (RJ THEME)
+       ========================================== */
+
+    /* 1. Nền tổng thể: Gradient kết hợp Trắng kem -> Hồng đậm pastel -> Cam đào -> Tím fandom */
+    body {
+      background: linear-gradient(160deg, #FFFDF9 0%, #f9536c 35%, #FFB088 70%, #E1BEE7 100%) !important;
+      color: #4A154B !important;
+      margin: 0;
+      overflow-x: hidden;
+    }
+
+    /* 2. Tiêu đề & Danh mục */
+    .category-title {
+      color: #7B1FA2 !important;
+      border-bottom: 2px solid #FF80AB !important;
+    }
+
+    /* 3. Thẻ Link (Trắng kem viền hồng đậm pastel, rê chuột hắt sáng cam đào & tím) */
+    .link-box {
+      background: #FFFFFF !important;
+      border: 1.5px solid #FF80AB !important;
+      color: #4A154B !important;
+      box-shadow: 0 4px 12px rgba(123, 31, 162, 0.1);
+      transition: all 0.3s ease;
+    }
+
+    .link-box:hover {
+      background: #FFF8F0 !important;
+      border-color: #FFB088 !important;
+      box-shadow: 0 4px 18px rgba(255, 176, 136, 0.4) !important;
+      transform: translateY(-2px);
+    }
+
+    /* 4. POPUP WELCOME SINH NHẬT JIN */
+    .jin-popup-overlay {
+      position: fixed;
+      top: 0; left: 0; width: 100vw; height: 100vh;
+      background: rgba(0, 0, 0, 0.35);
+      backdrop-filter: blur(5px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 10000;
+      opacity: 1;
+      transition: opacity 0.3s ease;
+    }
+
+    .jin-popup-card {
+      background: linear-gradient(135deg, #FFFDF9 0%, #FFE4EC 50%, #E8D5FF 100%);
+      border: 2px solid #FF80AB;
+      border-radius: 20px;
+      padding: 24px 20px;
+      text-align: center;
+      max-width: 320px;
+      width: 85%;
+      box-shadow: 0 10px 30px rgba(123, 31, 162, 0.3);
+      animation: popInJin 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    @keyframes popInJin {
+      0% { transform: scale(0.7); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    .jin-popup-icon { font-size: 36px; margin-bottom: 8px; }
+    .jin-popup-card h3 { color: #6A1B9A; margin: 0 0 10px 0; font-size: 20px; font-weight: 700; }
+    .jin-popup-card p { color: #5A4058; font-size: 14px; line-height: 1.5; margin-bottom: 18px; }
+
+    .jin-popup-btn {
+      background: linear-gradient(135deg, #FF80AB 0%, #FFB088 50%, #AB47BC 100%);
+      color: #FFFFFF;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 25px;
+      font-weight: bold;
+      font-size: 14px;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(255, 128, 171, 0.4);
+      transition: transform 0.2s;
+    }
+    .jin-popup-btn:hover { transform: scale(1.05); }
+
+    /* 5. HIỆU ỨNG MƯA ICON RƠI & MỜ DẦN MỊN MÀNG */
+    @keyframes jinRainFade {
+      0% {
+        transform: translateY(-30px) rotate(0deg);
+        opacity: 1;
+      }
+      70% {
+        opacity: 0.8;
+      }
+      100% {
+        transform: translateY(102vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    .jin-flake {
+      position: fixed;
+      top: 0;
+      pointer-events: none;
+      z-index: 9999;
+      animation-name: jinRainFade;
+      animation-timing-function: linear;
+      animation-fill-mode: forwards;
+    }
+
+    /* 6. KHUNG CHỨA LOGO & STICKER RJ 3D ĐUNG ĐƯA + NHÚN NHẢY */
+    .logo-wrapper {
+      position: relative;
+      display: inline-block;
+    }
+
+    .logo-sticker {
+      position: absolute;
+      top: -22px;
+      right: -8px;
+      width: 75px;
+      height: auto;
+      z-index: 10;
+      pointer-events: none;
+      transform-style: preserve-3d;
+    }
+
+    .rj-3d-bounce {
+      animation: rj3DBounce 2.2s infinite ease-in-out;
+    }
+
+    @keyframes rj3DBounce {
+      0%, 100% {
+        transform: perspective(400px) rotateY(0deg) rotateZ(0deg) translateY(0) scale(1);
+      }
+      25% {
+        transform: perspective(400px) rotateY(-25deg) rotateZ(-12deg) translateY(-10px) scale(1.1);
+      }
+      50% {
+        transform: perspective(400px) rotateY(0deg) rotateZ(0deg) translateY(-2px) scale(1);
+      }
+      75% {
+        transform: perspective(400px) rotateY(25deg) rotateZ(12deg) translateY(-10px) scale(1.1);
+      }
+    }
   </style>
 </head>
 <body>
+
+<!-- POPUP WELCOME SINH NHẬT JIN -->
+<div id="jinPopupOverlay" class="jin-popup-overlay">
+  <div class="jin-popup-card">
+    <div class="jin-popup-icon">🐹💖🎂</div>
+    <h3>Happy Jin Day! 🎂</h3>
+    <p>Chúc Jin luôn bình an, rực rỡ và tràn ngập hạnh phúc cùng BTS & ARMY! 💜🦙</p>
+    <button onclick="closeJinPopup()" class="jin-popup-btn">STREAM ✨</button>
+  </div>
+</div>
 
 <!-- Thẻ hiển thị lượt truy cập -->
 <div class="visitor-badge">
@@ -814,7 +952,10 @@
     </div>
   </div>
 
-    <img src="logo.png" class="profile-img" alt="logo">
+    <div class="logo-wrapper">
+      <img src="logo.png" class="profile-img" alt="logo">
+      <img src="rj.png" alt="RJ Sticker" class="logo-sticker rj-3d-bounce">
+    </div>
     
     <div class="top-title">NHỮNG CON BOT ĐAU LƯNG</div>
     <h1>SUPPORT ONLY FOR BTS</h1>
@@ -1044,7 +1185,7 @@ window.getCheerDayKey = getCheerDayKey;
     // 💣 2. MỞ / ĐÓNG MODAL CHEER BOMB & CHUYỂN BƯỚC BẮN
     function openCheerModal() {
       if (typeof updateUIUserInfo === 'function') {
-    updateUIUserInfo(); // 👈 Cập nhật số acc tích lũy mới nhất khi mở Pop-up
+    updateUIUserInfo();
   }
       const dayKey = getCheerDayKey();
       const hasSubmitted = localStorage.getItem(`cheer_submitted_${dayKey}`);
@@ -1053,16 +1194,13 @@ window.getCheerDayKey = getCheerDayKey;
       document.getElementById('cheerModal').style.display = 'flex';
 
       if (rem && parseInt(rem) > 0) {
-        // Đang bấm dở
         clicksRemaining = parseInt(rem);
         showStep('tap');
       } else if (hasSubmitted) {
-        // Đã hoàn thành trong ngày
         const userAccs = localStorage.getItem(`cheer_user_accs_${dayKey}`) || '0';
         document.getElementById('submittedAccCount').innerText = userAccs;
         showStep('done');
       } else {
-        // Chưa nhập báo cáo
         showStep('input');
       }
     }
@@ -1111,42 +1249,36 @@ window.getCheerDayKey = getCheerDayKey;
 
       const dayKey = getCheerDayKey();
 
-      // 1. Giảm 1 lượt bấm
       clicksRemaining--;
       localStorage.setItem(`cheer_rem_${dayKey}`, clicksRemaining.toString());
       document.getElementById('clicksRemainingText').innerText = clicksRemaining;
 
-      // 2. Tăng 1 điểm vào tổng Cheer Bomb hôm nay
       const currentTotal = getTodayCheerCount();
       const newTotal = currentTotal + 1;
       localStorage.setItem(`cheer_total_${dayKey}`, newTotal.toString());
       updateFloatingBadge();
 
-      // 3. Hiệu ứng nhún chiếc ARMY Bomb khi bấm
       const bombImg = document.getElementById('tapArmyBombImg');
       bombImg.style.transform = 'scale(0.82)';
       setTimeout(() => { bombImg.style.transform = 'scale(1)'; }, 100);
 
-      // 4. Tạo hạt ARMY Bomb nhỏ bay từ vị trí chạm con chuột/ngón tay lên
       createFlyingParticle(event.clientX, event.clientY);
 
-      // 5. Nếu đã bấm hết lượt
       if (clicksRemaining === 0) {
         localStorage.setItem(`cheer_submitted_${dayKey}`, 'true');
         const userAccs = localStorage.getItem(`cheer_user_accs_${dayKey}`);
         document.getElementById('submittedAccCount').innerText = userAccs;
 
-        // 💣 GỬI DỮ LIỆU SANG FIREBASE KHI BẤM XONG HẾT LƯỢT
-if (typeof window.sendDataToFirebase === 'function') {
-  window.sendDataToFirebase(userAccs);
-}
-if (typeof window.saveUserDataToFirebase === 'function') {
-  window.saveUserDataToFirebase(userAccs); // 👈 Đã sửa savedAccs -> userAccs
-}
-setTimeout(() => {
-  showStep('done');
-}, 500);
-   }
+        if (typeof window.sendDataToFirebase === 'function') {
+          window.sendDataToFirebase(userAccs);
+        }
+        if (typeof window.saveUserDataToFirebase === 'function') {
+          window.saveUserDataToFirebase(userAccs);
+        }
+        setTimeout(() => {
+          showStep('done');
+        }, 500);
+      }
     } 
 
     // TẠO HIỆU ỨNG HẠT BOMB BAY VỤT LÊN TRÊN
@@ -1159,7 +1291,6 @@ setTimeout(() => {
       
       document.body.appendChild(p);
 
-      // Tự động xóa thẻ HTML sau khi hiệu ứng hoạt hình kết thúc (1 giây)
       setTimeout(() => {
         if (p && p.parentNode) {
           p.parentNode.removeChild(p);
@@ -1169,20 +1300,18 @@ setTimeout(() => {
 
     // Xem Lịch Sử
     function toggleCheerHistory() {
-  const wrapper = document.getElementById('cheer-history-wrapper');
-  if (!wrapper) return;
+      const wrapper = document.getElementById('cheer-history-wrapper');
+      if (!wrapper) return;
 
-  if (wrapper.style.display === 'none' || wrapper.style.display === '') {
-    wrapper.style.display = 'block';
-    
-    // Gọi đúng hàm Firebase đã khai báo ở module bên dưới
-    if (typeof window.fetchCheerHistory === 'function') {
-      window.fetchCheerHistory();
+      if (wrapper.style.display === 'none' || wrapper.style.display === '') {
+        wrapper.style.display = 'block';
+        if (typeof window.fetchCheerHistory === 'function') {
+          window.fetchCheerHistory();
+        }
+      } else {
+        wrapper.style.display = 'none';
+      }
     }
-  } else {
-    wrapper.style.display = 'none';
-  }
-}
 
     // 🎟️ 3. TẠO KHUNG TỔNG BÁO CÁO DOANH THU TOUR (ACCORDION GOM GỌN)
     function createTourMainBox() {
@@ -1270,7 +1399,9 @@ setTimeout(() => {
 
           if (!location) return;
 
-          const formattedRevenue = (revenue || "-").replace(/\r?\n/g, "<br>");
+          const formattedRevenue = (revenue || "-").replace(/
+?
+/g, "<br>");
 
           const locCard = document.createElement('div');
           locCard.className = 'tour-location-card';
@@ -1313,19 +1444,18 @@ setTimeout(() => {
         const rawData = await response.json();
     
         container.innerHTML = ""; 
-// Lấy bài viết thuộc danh mục UPDATE mới nhất đưa lên Banner
-    const latestUpdate = rawData.find(item => {
-      const cat = (item.CATEGORY || item.category || "").toUpperCase();
-      return cat.includes("UPDATE");
-    });
+        const latestUpdate = rawData.find(item => {
+          const cat = (item.CATEGORY || item.category || "").toUpperCase();
+          return cat.includes("UPDATE");
+        });
 
-    if (latestUpdate) {
-      const updateTitle = latestUpdate.TITLE || latestUpdate.title || "Có hoạt động mới!";
-      const tickerElem = document.getElementById('updateTickerContent');
-      if (tickerElem) {
-        tickerElem.innerHTML = `🔥 <span class="ticker-highlight">UPDATE MỚI:</span> ${updateTitle} &nbsp;&nbsp;&nbsp;✦&nbsp;&nbsp;&nbsp; 🚀 CLICK VÀO MỤC UPDATE BÊN DƯỚI ĐỂ XEM CHI TIẾT!`;
-      }
-    }
+        if (latestUpdate) {
+          const updateTitle = latestUpdate.TITLE || latestUpdate.title || "Có hoạt động mới!";
+          const tickerElem = document.getElementById('updateTickerContent');
+          if (tickerElem) {
+            tickerElem.innerHTML = `🔥 <span class="ticker-highlight">UPDATE MỚI:</span> ${updateTitle} &nbsp;&nbsp;&nbsp;✦&nbsp;&nbsp;&nbsp; 🚀 CLICK VÀO MỤC UPDATE BÊN DƯỚI ĐỂ XEM CHI TIẾT!`;
+          }
+        }
         let lastCategory = "";
         let tourInserted = false;
 
@@ -1346,7 +1476,6 @@ setTimeout(() => {
           if (!title && !category) return;
 
           if (category && category !== lastCategory) {
-            // Khi vừa hoàn thành mục "UPDATE HOẠT ĐỘNG" -> Chèn Khung Tour Box vào ngay!
             if (!tourInserted && lastCategory && lastCategory.toLowerCase().includes("update")) {
               container.appendChild(createTourMainBox());
               tourInserted = true;
@@ -1419,15 +1548,16 @@ setTimeout(() => {
       document.getElementById('guideModal').style.display = 'none';
     }
 
-     window.onclick = function(event) {
+    window.onclick = function(event) {
       let guideModal = document.getElementById('guideModal');
       let cheerModal = document.getElementById('cheerModal');
-      let mixtapeModal = document.getElementById('mixtapeModal'); // Thêm dòng này
+      let mixtapeModal = document.getElementById('mixtapeModal');
       
       if (event.target == guideModal) { guideModal.style.display = "none"; }
       if (event.target == cheerModal) { cheerModal.style.display = "none"; }
-      if (event.target == mixtapeModal) { mixtapeModal.style.display = "none"; } // Thêm dòng này
+      if (event.target == mixtapeModal) { mixtapeModal.style.display = "none"; }
     }
+
     // Khởi chạy ứng dụng
     updateFloatingBadge();
     fetchLinksFromSheet();
@@ -1439,7 +1569,7 @@ setTimeout(() => {
   const firebaseConfig = {
     apiKey: "AIzaSyCWGSuA2uDHPk-Qeu9dUs9YzF21TbaIMdg",
     authDomain: "cheerbomb-949e7.firebaseapp.com",
-    databaseURL: "https://cheerbomb-949e7-default-rtdb.asia-southeast1.firebasedatabase.app", // ✅ Đã thêm dấu phẩy
+    databaseURL: "https://cheerbomb-949e7-default-rtdb.asia-southeast1.firebasedatabase.app",
     projectId: "cheerbomb-949e7",
     storageBucket: "cheerbomb-949e7.firebasestorage.app",
     messagingSenderId: "679595042969",
@@ -1449,11 +1579,11 @@ setTimeout(() => {
 
   const app = initializeApp(firebaseConfig);
   const db = getDatabase(app);
-// ============================================================
+
+   // ============================================================
    // 💌 HỆ THỐNG GỬI LỜI NHẮN LÊN BANNER (REALTIME)
    // ============================================================
 
-   // 1. Mở Pop-up Gửi Lời Nhắn
    window.openMessageModal = function() {
      const dayKey = typeof window.getCheerDayKey === 'function' ? window.getCheerDayKey() : new Date().toISOString().split('T')[0];
      const sentCount = parseInt(localStorage.getItem(`msg_count_${dayKey}`) || '0');
@@ -1467,7 +1597,6 @@ setTimeout(() => {
      document.getElementById('messageModal').style.display = 'none';
    };
 
-   // 2. Gửi Lời Nhắn lên Firebase
    window.submitBannerMessage = async function() {
      const dayKey = typeof window.getCheerDayKey === 'function' ? window.getCheerDayKey() : new Date().toISOString().split('T')[0];
      const sentCount = parseInt(localStorage.getItem(`msg_count_${dayKey}`) || '0');
@@ -1512,7 +1641,6 @@ setTimeout(() => {
      }
    };
 
-   // 3. Lắng nghe Lời nhắn từ Firebase & Cập nhật lên Banner Realtime (Nối đuôi vô tận & Tự điều chỉnh tốc độ)
 function listenBannerMessages() {
   const dayKey = typeof window.getCheerDayKey === 'function' ? window.getCheerDayKey() : new Date().toISOString().split('T')[0];
   const msgRef = ref(db, `banner_messages/${dayKey}`);
@@ -1527,7 +1655,6 @@ function listenBannerMessages() {
       const data = snapshot.val();
       const msgList = Object.values(data);
       
-      // Nối TẤT CẢ các tin nhắn đã ghi nhận từ người dùng
       const tickerHtml = msgList.map(m => 
         `💬 <span class="ticker-highlight">${m.nickname}:</span> "${m.text}"`
       ).join(' &nbsp;&nbsp;&nbsp;✦&nbsp;&nbsp;&nbsp; ');
@@ -1537,13 +1664,11 @@ function listenBannerMessages() {
       baseText = `💬 <span class="ticker-highlight">NCBDL TEAM:</span> "Hãy là người đầu tiên gửi lời nhắn/lời chúc cho ngày hôm nay! Bấm nút Phong Thư ở góc dưới bên phải để gửi nhé! 💜" &nbsp;&nbsp;&nbsp;✦&nbsp;&nbsp;&nbsp; `;
     }
 
-    // Nhân đôi chuỗi tin nhắn để gối đầu nối đuôi không khoảng trống
     tickerElem.innerHTML = baseText + baseText;
 
-    // TỰ ĐỘNG TÍNH THỜI GIAN CHẠY DỰA TRÊN ĐỘ DÀI TIN NHẮN
     requestAnimationFrame(() => {
-      const singleWidth = tickerElem.scrollWidth / 2; // Độ dài 1 lượt tin nhắn
-      const speed = 100; // Tốc độ lướt chữ (55px/s)
+      const singleWidth = tickerElem.scrollWidth / 2;
+      const speed = 100;
       const calculatedDuration = Math.max(15, singleWidth / speed);
       
       tickerElem.style.animationDuration = `${calculatedDuration}s`;
@@ -1551,7 +1676,7 @@ function listenBannerMessages() {
   });
 }
    listenBannerMessages();
-  // 1. Hàm gửi dữ liệu lên Firebase
+
   async function sendDataToFirebase(amount) {
     const today = typeof window.getCheerDayKey === 'function' ? window.getCheerDayKey() : new Date().toISOString().split('T')[0];
     const dayRef = ref(db, `cheer_history/${today}`);
@@ -1572,7 +1697,7 @@ function listenBannerMessages() {
       console.error("❌ Lỗi khi gửi dữ liệu lên Firebase:", error);
     }
   }
-// 💣 Hàm lắng nghe Tổng Cheer Bomb toàn web trong ngày (Realtime)
+
   function listenToTodayCheerTotal() {
     const today = typeof window.getCheerDayKey === 'function' 
       ? window.getCheerDayKey() 
@@ -1580,7 +1705,6 @@ function listenBannerMessages() {
 
     const dayRef = ref(db, `cheer_history/${today}`);
 
-    // Kết nối Realtime
     onValue(dayRef, (snapshot) => {
       let total = 0;
       if (snapshot.exists()) {
@@ -1594,20 +1718,18 @@ function listenBannerMessages() {
 
       const formattedTotal = total.toLocaleString('vi-VN');
 
-      // 1. Cập nhật số đếm ở nút trôi nổi
       const badge = document.getElementById('floating-bomb-count');
       if (badge) {
         badge.innerText = formattedTotal;
       }
 
-      // 2. Cập nhật số đếm ở ô Cheer Bomb hôm nay trên giao diện (nếu có)
       const todayBox = document.getElementById('today-bomb-count');
       if (todayBox) {
         todayBox.innerText = formattedTotal;
       }
     });
   }
-  // 2. Hàm lấy lịch sử từ Firebase & Hiển thị lên giao diện
+
   async function fetchCheerHistoryFromFirebase() {
     const listContainer = document.getElementById('cheer-history-list');
     if (!listContainer) return;
@@ -1625,7 +1747,6 @@ function listenBannerMessages() {
           return;
         }
 
-        // Lọc bỏ phần tử null/undefined và chuẩn hóa dữ liệu
         const historyArray = Object.keys(data)
           .filter(dateKey => data[dateKey] !== null && data[dateKey] !== undefined)
           .map(dateKey => {
@@ -1634,7 +1755,6 @@ function listenBannerMessages() {
             return { date: dateKey, total: total };
           });
 
-        // Sắp xếp ngày mới nhất lên đầu
         historyArray.sort((a, b) => b.date.localeCompare(a.date));
 
         const recent7Days = historyArray.slice(0, 7);
@@ -1665,30 +1785,28 @@ function listenBannerMessages() {
 
   window.sendDataToFirebase = sendDataToFirebase;
   window.fetchCheerHistory = fetchCheerHistoryFromFirebase;
-  // ============================================================
+
+// ============================================================
 // 🔑 MÃ KHÔI PHỤC (SYNC CODE), BIỆT DANH & TÍCH LŨY
 // ============================================================
 
-// 1. Khởi tạo / Lấy Mã Khôi Phục & Biệt Danh từ localStorage
 function getOrCreateUserSyncCode() {
   let userCode = localStorage.getItem('cheer_user_sync_code');
   let userNick = localStorage.getItem('cheer_user_nickname');
 
   if (!userCode) {
-    // Tạo mã ngẫu nhiên dạng CB-XXXXX (VD: CB-89A12)
     userCode = 'CB-' + Math.random().toString(36).substring(2, 7).toUpperCase();
     localStorage.setItem('cheer_user_sync_code', userCode);
   }
 
   if (!userNick) {
-    userNick = "DOI_TEN"; // Tên mặc định nếu chưa đặt
+    userNick = "DOI_TEN";
     localStorage.setItem('cheer_user_nickname', userNick);
   }
 
   return { userCode, userNick };
 }
 
-// Hiển thị thông tin người dùng & Tổng số acc tích lũy ra Pop-up
 function updateUIUserInfo() {
   const { userCode, userNick } = getOrCreateUserSyncCode();
   const totalAccs = localStorage.getItem('user_total_accs') || '0';
@@ -1702,18 +1820,17 @@ function updateUIUserInfo() {
   if (totalElem) totalElem.innerText = totalAccs;
 }
 
-// 3. Đổi biệt danh (Giới hạn 30 ngày / 1 lần)
 window.changeUserNickname = async function() {
   const lastChanged = localStorage.getItem('cheer_nickname_last_changed');
   const NOW = Date.now();
-  const THIRTY_DAYS_MS = 30 * 24 * 60 * 60 * 1000; // 30 ngày tính theo millisecond
+  const THIRTY_DAYS_MS = 30 * 24 * 60 * 60 * 1000;
 
-  // Kiểm tra xem đã đủ 30 ngày kể từ lần đổi gần nhất chưa
   if (lastChanged) {
     const timePassed = NOW - parseInt(lastChanged);
     if (timePassed < THIRTY_DAYS_MS) {
       const daysLeft = Math.ceil((THIRTY_DAYS_MS - timePassed) / (1000 * 60 * 60 * 24));
-      alert(`⚠️ Bạn chỉ có thể đổi biệt danh 30 ngày một lần!\nVui lòng quay lại sau ${daysLeft} ngày nữa.`);
+      alert(`⚠️ Bạn chỉ có thể đổi biệt danh 30 ngày một lần!
+Vui lòng quay lại sau ${daysLeft} ngày nữa.`);
       return;
     }
   }
@@ -1724,11 +1841,9 @@ window.changeUserNickname = async function() {
   if (newNick && newNick.trim() !== "") {
     const cleanNick = newNick.trim();
     
-    // Lưu biệt danh mới & Mốc thời gian đổi vào máy
     localStorage.setItem('cheer_user_nickname', cleanNick);
     localStorage.setItem('cheer_nickname_last_changed', NOW.toString());
 
-    // Cập nhật lên Firebase
     const { userCode } = getOrCreateUserSyncCode();
     try {
       if (typeof ref !== 'undefined' && typeof update !== 'undefined' && typeof db !== 'undefined') {
@@ -1746,17 +1861,16 @@ window.changeUserNickname = async function() {
   }
 };
 
-// 4. Sao chép Mã Khôi Phục khi bấm [📋 Sao chép]
 window.copyUserSyncCode = function() {
   const { userCode } = getOrCreateUserSyncCode();
   navigator.clipboard.writeText(userCode).then(() => {
-    alert(`📋 Đã sao chép Mã Khôi Phục: ${userCode}\nHãy lưu/chụp ảnh lại mã này để khôi phục khi đổi máy nhé!`);
+    alert(`📋 Đã sao chép Mã Khôi Phục: ${userCode}
+Hãy lưu/chụp ảnh lại mã này để khôi phục khi đổi máy nhé!`);
   }).catch(() => {
     prompt("Mã khôi phục của bạn là (hãy sao chép thủ công):", userCode);
   });
 };
 
-// 5. Khôi phục dữ liệu khi bấm [Khôi phục / Đổi máy]
 window.handleRestoreButtonClick = async function() {
   const inputCode = prompt("🔑 Nhập Mã Khôi Phục cá nhân của bạn (Ví dụ: CB-89A12):");
   if (!inputCode) return;
@@ -1770,13 +1884,14 @@ window.handleRestoreButtonClick = async function() {
     if (snapshot.exists()) {
       const userData = snapshot.val();
       
-      // Lưu dữ liệu đã khôi phục vào máy mới
       localStorage.setItem('cheer_user_sync_code', cleanCode);
       if (userData.nickname) localStorage.setItem('cheer_user_nickname', userData.nickname);
       if (userData.totalAccs !== undefined) localStorage.setItem('user_total_accs', userData.totalAccs);
-if (userData.lastNicknameChange) localStorage.setItem('cheer_nickname_last_changed', userData.lastNicknameChange);
-      alert(`🎉 Khôi phục thành công!\nBiệt danh: ${userData.nickname || 'ARMY'}\nTổng acc đã tích lũy: ${userData.totalAccs || 0} acc`);
-      location.reload(); // Tải lại trang để áp dụng giao diện & tiến trình mới
+      if (userData.lastNicknameChange) localStorage.setItem('cheer_nickname_last_changed', userData.lastNicknameChange);
+      alert(`🎉 Khôi phục thành công!
+Biệt danh: ${userData.nickname || 'ARMY'}
+Tổng acc đã tích lũy: ${userData.totalAccs || 0} acc`);
+      location.reload();
     } else {
       alert("❌ Mã khôi phục không tồn tại trên hệ thống. Vui lòng kiểm tra lại!");
     }
@@ -1786,16 +1901,13 @@ if (userData.lastNicknameChange) localStorage.setItem('cheer_nickname_last_chang
   }
 };
 
-// 7. Cập nhật dữ liệu cá nhân lên Firebase khi người dùng gửi báo cáo Cheer Bomb
 async function saveUserDataToFirebase(addedAccs) {
   const { userCode, userNick } = getOrCreateUserSyncCode();
   const currentTotal = parseInt(localStorage.getItem('user_total_accs') || '0');
   const newTotal = currentTotal + parseInt(addedAccs);
 
-  // Lưu lại vào máy người dùng
   localStorage.setItem('user_total_accs', newTotal);
 
-  // Đồng bộ lên Firebase
   try {
     const userRef = ref(db, `users/${userCode}`);
     await set(userRef, {
@@ -1808,20 +1920,19 @@ async function saveUserDataToFirebase(addedAccs) {
     console.error("Lỗi lưu dữ liệu cá nhân lên Firebase:", e);
   }
 }
-// Chạy tự động khi tải xong trang web
+
 document.addEventListener('DOMContentLoaded', () => {
   updateUIUserInfo();
-  updateVisitorCount();       // 👈 Thêm dòng này để chạy bộ đếm
-  listenToTodayCheerTotal();  // 👈 Thêm dòng này để đồng bộ Cheer Bomb toàn web
-window.updateUIUserInfo = updateUIUserInfo;
-window.saveUserDataToFirebase = saveUserDataToFirebase;
+  updateVisitorCount();
+  listenToTodayCheerTotal();
+  createJinFallingEffect();
+  window.updateUIUserInfo = updateUIUserInfo;
+  window.saveUserDataToFirebase = saveUserDataToFirebase;
 });
 
-// Hàm đếm lượt truy cập CHUẨN REALTIME
 async function updateVisitorCount() {
   const visitRef = ref(db, 'site_visits');
 
-  // Lắng nghe Realtime lượt truy cập
   onValue(visitRef, (snapshot) => {
     let count = snapshot.exists() ? (parseInt(snapshot.val()) || 0) : 0;
     const countElem = document.getElementById('visitor-count');
@@ -1830,7 +1941,6 @@ async function updateVisitorCount() {
     }
   });
 
-  // Tăng +1 lượt đếm nếu là thiết bị/trình duyệt mới
   try {
     if (!localStorage.getItem('has_visited_site')) {
       const snapshot = await get(visitRef);
@@ -1843,7 +1953,8 @@ async function updateVisitorCount() {
     console.error("Lỗi đếm lượt truy cập:", err);
   }
 }
-// Hàm hiển thị popup, giữ nguyên giao diện xác minh mỗi lần mở.
+
+// Hàm hiển thị popup Mixtape
 window.openMixtape = function() {
   document.getElementById('mixtapeModal').style.display = 'flex';
 };
@@ -1865,6 +1976,43 @@ window.verifyMixtapeAnswer = function(event) {
   if (!frame.src) frame.src = frame.dataset.src;
   return false;
 };
+
+// ==========================================
+// 🐹 JS GIAO DIỆN SINH NHẬT JIN (POPUP & MƯA ICON)
+// ==========================================
+function closeJinPopup() {
+  const overlay = document.getElementById('jinPopupOverlay');
+  if (overlay) {
+    overlay.style.opacity = '0';
+    setTimeout(() => {
+      overlay.style.display = 'none';
+    }, 300);
+  }
+}
+
+function createJinFallingEffect() {
+  const symbols = ['🐹', '💖', '💜', '🎂', '✨'];
+  
+  setInterval(() => {
+    const flake = document.createElement('div');
+    flake.className = 'jin-flake';
+    flake.innerText = symbols[Math.floor(Math.random() * symbols.length)];
+    
+    flake.style.left = Math.random() * 100 + 'vw';
+    flake.style.fontSize = (Math.random() * 14 + 14) + 'px';
+    
+    const duration = Math.random() * 3 + 4;
+    flake.style.animationDuration = duration + 's';
+
+    document.body.appendChild(flake);
+
+    setTimeout(() => {
+      flake.remove();
+    }, duration * 1000);
+  }, 350);
+}
+
+window.closeJinPopup = closeJinPopup;
 </script>
 </body>
 </html>
