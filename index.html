@@ -795,10 +795,161 @@
       transform: scale(1.15); 
       color: #ffffff; 
     }
+    /* ==========================================
+   🐹 BỘ GIAO DIỆN MỪNG SINH NHẬT JIN (RJ THEME)
+   ========================================== */
+
+/* 1. Nền tổng thể */
+body {
+  background: linear-gradient(160deg, #FFFDF9 0%, #f9536c 35%, #FFB088 70%, #E1BEE7 100%) !important;
+  color: #4A154B !important;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* 2. Tiêu đề & Danh mục */
+.category-title {
+  color: #7B1FA2 !important;
+  border-bottom: 2px solid #FF80AB !important;
+}
+
+/* 3. Thẻ Link */
+.link-box {
+  background: #FFFFFF !important;
+  border: 1.5px solid #FF80AB !important;
+  color: #4A154B !important;
+  box-shadow: 0 4px 12px rgba(123, 31, 162, 0.1);
+  transition: all 0.3s ease;
+}
+
+.link-box:hover {
+  background: #FFF8F0 !important;
+  border-color: #FFB088 !important;
+  box-shadow: 0 4px 18px rgba(255, 176, 136, 0.4) !important;
+  transform: translateY(-2px);
+}
+
+/* 4. POPUP WELCOME SINH NHẬT JIN */
+.jin-popup-overlay {
+  position: fixed;
+  top: 0; left: 0; width: 100vw; height: 100vh;
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+.jin-popup-card {
+  background: linear-gradient(135deg, #FFFDF9 0%, #FFE4EC 50%, #E8D5FF 100%);
+  border: 2px solid #FF80AB;
+  border-radius: 20px;
+  padding: 24px 20px;
+  text-align: center;
+  max-width: 320px;
+  width: 85%;
+  box-shadow: 0 10px 30px rgba(123, 31, 162, 0.3);
+  animation: popInJin 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes popInJin {
+  0% { transform: scale(0.7); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.jin-popup-icon { font-size: 36px; margin-bottom: 8px; }
+.jin-popup-card h3 { color: #6A1B9A; margin: 0 0 10px 0; font-size: 20px; font-weight: 700; }
+.jin-popup-card p { color: #5A4058; font-size: 14px; line-height: 1.5; margin-bottom: 18px; }
+
+.jin-popup-btn {
+  background: linear-gradient(135deg, #FF80AB 0%, #FFB088 50%, #AB47BC 100%);
+  color: #FFFFFF;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(255, 128, 171, 0.4);
+  transition: transform 0.2s;
+}
+.jin-popup-btn:hover { transform: scale(1.05); }
+
+/* 5. HIỆU ỨNG MƯA ICON RƠI */
+@keyframes jinRainFade {
+  0% {
+    transform: translateY(-30px) rotate(0deg);
+    opacity: 1;
+  }
+  70% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(102vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.jin-flake {
+  position: fixed;
+  top: 0;
+  pointer-events: none;
+  z-index: 9999;
+  animation-name: jinRainFade;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+/* 6. STICKER RJ 3D TRÊN LOGO */
+.logo-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.logo-sticker {
+  position: absolute;
+  top: -22px;
+  right: -8px;
+  width: 75px;
+  height: auto;
+  z-index: 10;
+  pointer-events: none;
+  transform-style: preserve-3d;
+}
+
+.rj-3d-bounce {
+  animation: rj3DBounce 2.2s infinite ease-in-out;
+}
+
+@keyframes rj3DBounce {
+  0%, 100% {
+    transform: perspective(400px) rotateY(0deg) rotateZ(0deg) translateY(0) scale(1);
+  }
+  25% {
+    transform: perspective(400px) rotateY(-25deg) rotateZ(-12deg) translateY(-10px) scale(1.1);
+  }
+  50% {
+    transform: perspective(400px) rotateY(0deg) rotateZ(0deg) translateY(-2px) scale(1);
+  }
+  75% {
+    transform: perspective(400px) rotateY(25deg) rotateZ(12deg) translateY(-10px) scale(1.1);
+  }
+}
   </style>
 </head>
 <body>
 
+  <div id="jinPopupOverlay" class="jin-popup-overlay">
+  <div class="jin-popup-card">
+    <div class="jin-popup-icon">🐹💖🎂</div>
+    <h3>Happy Jin Day! 🎂</h3>
+    <p>Chúc Jin luôn bình an, rực rỡ và tràn ngập hạnh phúc cùng BTS & ARMY! 💜🦙</p>
+    <button onclick="closeJinPopup()" class="jin-popup-btn">STREAM ✨</button>
+  </div>
+</div>
 <!-- Thẻ hiển thị lượt truy cập -->
 <div class="visitor-badge">
   ĐÃ CÓ <span id="visitor-count" style="color: #7000f9;">...</span> NGƯỜI GHÉ CHƠI
@@ -814,7 +965,10 @@
     </div>
   </div>
 
-    <img src="logo.png" class="profile-img" alt="logo">
+    <div class="logo-wrapper">
+  <img src="logo.png" class="profile-img" alt="logo">
+  <img src="rj.png" alt="RJ Sticker" class="logo-sticker rj-3d-bounce">
+</div>
     
     <div class="top-title">NHỮNG CON BOT ĐAU LƯNG</div>
     <h1>SUPPORT ONLY FOR BTS</h1>
@@ -1864,6 +2018,43 @@ window.verifyMixtapeAnswer = function(event) {
   frame.style.display = 'block';
   if (!frame.src) frame.src = frame.dataset.src;
   return false;
+function closeJinPopup() {
+    const overlay = document.getElementById('jinPopupOverlay');
+    if (overlay) {
+      overlay.style.opacity = '0';
+      setTimeout(() => {
+        overlay.style.display = 'none';
+      }, 300);
+    }
+  }
+
+  function createJinFallingEffect() {
+    const symbols = ['🐹', '💖', '💜', '🎂', '✨'];
+
+    setInterval(() => {
+      const flake = document.createElement('div');
+      flake.className = 'jin-flake';
+      flake.innerText = symbols[Math.floor(Math.random() * symbols.length)];
+
+      flake.style.left = Math.random() * 100 + 'vw';
+      flake.style.fontSize = (Math.random() * 14 + 14) + 'px';
+
+      const duration = Math.random() * 3 + 4;
+      flake.style.animationDuration = duration + 's';
+
+      document.body.appendChild(flake);
+
+      setTimeout(() => {
+        flake.remove();
+      }, duration * 1000);
+    }, 350);
+  }
+
+  window.closeJinPopup = closeJinPopup;
+
+  document.addEventListener('DOMContentLoaded', () => {
+    createJinFallingEffect();
+  });
 };
 </script>
 </body>
